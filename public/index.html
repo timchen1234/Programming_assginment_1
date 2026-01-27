@@ -1,126 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Grid - Combine Fine Images</title>
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 
 <body>
-  <header>
-    <nav>
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="site-nav">
       <div class="logo">
-        <div class="logo-icon"></div>
+        <img src="assets/images/icon-layout.svg" alt="Grid logo" class="logo-img">
         <span>Grid</span>
       </div>
+
       <ul class="nav-links">
         <li><a href="#features">How it works</a></li>
         <li><a href="#services">Who we are</a></li>
         <li><a href="#pricing">What we do</a></li>
         <li><a href="#contact">Contact us</a></li>
       </ul>
+
       <a href="#" class="sign-in-btn">Sign in</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <article class="hero-content">
-        <h1>Combine <span class="fine">fine</span> images</h1>
-        <p class="hero-subtitle">To represent a product</p>
-        <p class="hero-description">
-          Easily combine multiple images with any other elements to create a unified design for your product.
-        </p>
-        <div class="image-grid">
-          <div class="grid-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
-          <div class="grid-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
-          <div class="grid-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
-          <div class="grid-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
-          <div class="grid-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
-          <div class="grid-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+    <!-- HERO -->
+    <section class="hero" id="features">
+      <div class="hero-wrap">
+        <!-- LEFT -->
+        <article class="hero-left">
+          <h1>Combine <span class="fine">fine</span> images</h1>
+          <p class="hero-subtitle">To represent a product</p>
+
+          <p class="hero-description">
+            Use mixed grid with imagery, replace with your own photos and descriptions
+          </p>
+
+          <div class="hero-tall-card">
+            <p class="hero-card-title">We aimed to deliver HQ templates for Figma</p>
+            <p class="hero-card-sub">Used by 123 people</p>
+          </div>
+
+          <a href="#" class="learn-more-btn">Learn more</a>
+        </article>
+
+        <!-- RIGHT -->
+        <div class="hero-grid" aria-label="Hero collage grid">
+          <div class="tile tile-1"><span>Consider it done!</span></div>
+          <div class="tile tile-2"></div>
+          <div class="tile tile-3"></div>
+          <div class="tile tile-4"></div>
+          <div class="tile tile-5"><span>See my goal?</span></div>
+          <div class="tile tile-6"></div>
         </div>
-        <a href="#" class="learn-more-btn">Learn more</a>
-      </article>
+      </div>
     </section>
 
+    <!-- SERVICES -->
     <section class="services" id="services">
-      <article class="services-content">
+      <div class="services-content">
         <h2>Delivering good designs since 1954 🎨</h2>
         <p class="services-intro">
           We're the multi-purpose design lab solutions for business. We help you bridge gaps between your specific,
           templates and developers to empower all involved.
         </p>
+
         <div class="services-grid">
+          <!-- 1 -->
           <article class="service-card">
-            <div class="service-icon icon-pink">🎯</div>
+            <div class="service-icon icon-pink">
+              <img class="service-icon-img" src="assets/images/icon-phone-call.svg" alt="Support icon">
+            </div>
             <h3>Support</h3>
-            <p>Delivering good designs since 1954. We provide expert personalized support with annual reviews and best
-              design tips.</p>
+            <p>
+              Delivering good designs since 1954. We provide expert personalized support with annual reviews and best
+              design tips.
+            </p>
             <a href="#" class="service-link">Learn more</a>
           </article>
+
+          <!-- 2 -->
           <article class="service-card">
-            <div class="service-icon icon-blue">📈</div>
+            <div class="service-icon icon-blue">
+              <img class="service-icon-img" src="assets/images/icon-pie-chart.svg" alt="Sales growth icon">
+            </div>
             <h3>Sales growth</h3>
-            <p>Delivering good designs since 1954 when no one else did responding will fit expert best.</p>
+            <p>Identify qualified customers with easy-to-use live chat messaging and AI-based sales bot.</p>
             <a href="#" class="service-link">Learn more</a>
           </article>
+
+          <!-- 3 -->
           <article class="service-card">
-            <div class="service-icon icon-green">🎨</div>
+            <div class="service-icon icon-green">
+              <img class="service-icon-img" src="assets/images/Lightning.svg" alt="Components-driven icon">
+            </div>
             <h3>Components-driven</h3>
-            <p>Delivering good designs since 1954. We provide expert personalized support with annual reviews and best
-              design.</p>
+            <p>
+              Delivering faster and more personalized support with shared screens and cool design systems for Figma.
+            </p>
             <a href="#" class="service-link">Learn more</a>
           </article>
+
+          <!-- 4 -->
           <article class="service-card">
-            <div class="service-icon icon-teal">💎</div>
+            <div class="service-icon icon-teal">
+              <img class="service-icon-img" src="assets/images/icon-thumbs-up.svg" alt="Swap the icon icon">
+            </div>
             <h3>Swap the icon</h3>
-            <p>Delivering good designs since 1954 when relatively cool controlled computed tools to click faster.</p>
+            <p>Toggle to any icon within instances and customize outline stroke to match a bolder or lighter feel.</p>
             <a href="#" class="service-link">Learn more</a>
           </article>
         </div>
-      </article>
+      </div>
     </section>
 
+    <!-- PRICING -->
     <section class="pricing" id="pricing">
       <article class="pricing-content">
         <h2>Affordable pricing</h2>
         <p class="pricing-toggle">Bill me <span class="monthly">monthly</span> • yearly</p>
+
         <div class="pricing-cards">
           <article class="pricing-card">
-            <h3>Free</h3>
-            <p>Forever</p>
-            <div class="price">$0<span class="price-period"> / forever</span></div>
+            <p class="tier">Free</p>
+            <div class="price-row">
+              <span class="price">$0</span>
+              <span class="price-period">/ forever</span>
+            </div>
             <ul class="features">
-              <li>Complimentary draft system</li>
-              <li>Sales bouncing landing pages</li>
-              <li>Awesome Partner Love pack</li>
+              <li class="gray">Components-driven system</li>
+              <li class="gray">Sales-boosting landing pages</li>
+              <li class="gray">Awesome Feather icons pack</li>
             </ul>
             <button class="pricing-btn outline">Try for free</button>
           </article>
-          <article class="pricing-card">
-            <h3>Individual</h3>
-            <p>Billed annually</p>
-            <div class="price">$24<span class="price-period"> / user/yr</span></div>
+
+          <article class="pricing-card featured">
+            <div class="best-pill">BEST!</div>
+            <p class="tier purple">Individual</p>
+            <div class="price-row big">
+              <span class="price">$24</span>
+              <span class="price-period">/ month</span>
+            </div>
             <ul class="features">
-              <li>Complimentary draft system</li>
-              <li>Sales bouncing landing pages</li>
-              <li>Resource Partner Love pack</li>
-              <li>Planned into 3 different styles</li>
-              <li>365 Total In-depth figure</li>
+              <li class="yellow">Components-driven system</li>
+              <li class="yellow">Sales-boosting landing pages</li>
+              <li class="yellow">Awesome Feather icons pack</li>
+              <li class="yellow">Themed into 3 different styles</li>
+              <li class="yellow">Will help to learn Figma</li>
             </ul>
             <button class="pricing-btn">Regular license</button>
           </article>
+
           <article class="pricing-card">
-            <h3>Corporate</h3>
-            <p>Billed annually</p>
-            <div class="price">$12<span class="price-period"> / user/yr</span></div>
+            <p class="tier">Corporate</p>
+            <div class="price-row">
+              <span class="price">$12</span>
+              <span class="price-period">/ editor</span>
+            </div>
             <ul class="features">
-              <li>Complimentary draft system</li>
-              <li>Sales bouncing landing pages</li>
-              <li>Awesome Partner Love pack</li>
-              <li>Themed into 3 different styles</li>
+              <li class="green">Components-driven system</li>
+              <li class="green">Sales-boosting landing pages</li>
+              <li class="green">Awesome Feather icons pack</li>
+              <li class="green">Themed into 3 different styles</li>
             </ul>
             <button class="pricing-btn outline">Extended license</button>
           </article>
@@ -129,83 +175,78 @@
     </section>
   </main>
 
-  <footer>
-    <article class="footer-content">
-      <div class="footer-top" id="contact">
-        <div class="footer-logo">hello@fasterapp.com</div>
-        <div class="social-icons">
-          <div class="social-icon">f</div>
-          <div class="social-icon">in</div>
-          <div class="social-icon">ig</div>
-          <div class="social-icon">tw</div>
-        </div>
-      </div>
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-wrap">
+      <section class="footer-left">
+        <p class="footer-kicker">FOLLOW US</p>
 
-      <form class="contact-form">
-        <div class="form-row">
-          <div class="form-group">
-            <label>About team app</label>
-            <input type="text" placeholder="Your name">
-          </div>
-          <div class="form-group">
-            <label>Your name</label>
-            <input type="text" placeholder="Your name">
-          </div>
+        <div class="footer-social">
+          <a class="social-btn" href="#" aria-label="Facebook">f</a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+          <a class="social-btn" href="#" aria-label="Dribbble">🏀</a>
+          <a class="social-btn" href="#" aria-label="Twitter">tw</a>
         </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label>Resources</label>
-            <input type="text" placeholder="Resources">
-          </div>
-          <div class="form-group">
-            <label>E-mail</label>
-            <input type="email" placeholder="your@email.com">
-          </div>
-        </div>
-        <div class="form-group">
-          <label>Leave your message</label>
-          <textarea rows="4" placeholder="Your message"></textarea>
-        </div>
-        <button type="submit" class="submit-btn">SEND</button>
-      </form>
 
-      <nav class="footer-links">
-        <section class="footer-column">
-          <h4>About team app</h4>
-          <ul>
-            <li><a href="#">Discover</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">How the App</a></li>
-          </ul>
-        </section>
-        <section class="footer-column">
-          <h4>We can help</h4>
-          <ul>
-            <li><a href="#">Terms of Service</a></li>
-            <li><a href="#">Privacy Policy</a></li>
-          </ul>
-        </section>
-        <section class="footer-column">
-          <h4>An extra</h4>
-          <ul>
-            <li><a href="#">Resources</a></li>
-            <li><a href="#">Newsletter</a></li>
-          </ul>
-        </section>
-        <section class="footer-column">
-          <h4>Social</h4>
-          <ul>
-            <li><a href="#">Twitter</a></li>
-            <li><a href="#">Instagram</a></li>
-          </ul>
-        </section>
-      </nav>
+        <div class="footer-links-grid">
+          <section class="links-col">
+            <p class="footer-kicker">INFORMATION</p>
+            <a href="#">About Faster app</a>
+            <a href="#">Get in Touch</a>
+            <a href="#">Things We Like</a>
+          </section>
 
-      <div class="copyright">
-        Copyright © 2025 | Your Company
-      </div>
-    </article>
+          <section class="links-col">
+            <p class="footer-kicker">&nbsp;</p>
+            <a href="#">Onhovered / Active</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </section>
+
+          <section class="links-col">
+            <p class="footer-kicker">&nbsp;</p>
+            <a href="#">We are hiring!</a>
+            <a href="#">Resources</a>
+          </section>
+        </div>
+      </section>
+
+      <section class="footer-right">
+        <p class="footer-kicker">FOLLOW US</p>
+        <a class="footer-email" href="mailto:hello@fasterapp.com">hello@fasterapp.com</a>
+
+        <p class="footer-kicker mt">KEEP IN TOUCH</p>
+
+        <form class="footer-form">
+          <div class="form-row">
+            <div class="field pill">
+              <input type="text" placeholder="Your name" />
+              <span class="field-icon">👤</span>
+            </div>
+
+            <div class="field pill">
+              <input type="email" placeholder="E-mail" />
+              <span class="field-icon">✉️</span>
+            </div>
+          </div>
+
+          <div class="form-row form-row--message">
+            <div class="field message">
+              <textarea rows="2" placeholder="Leave your message"></textarea>
+              <span class="field-icon">✎</span>
+            </div>
+
+            <button class="send-btn" type="submit">SEND</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 180" preserveAspectRatio="none">
+        <path d="M0,90 C240,140 480,20 720,80 C960,140 1200,40 1440,90 L1440,180 L0,180 Z" fill="#ffeaa7"></path>
+      </svg>
+    </div>
   </footer>
 </body>
-
 </html>
